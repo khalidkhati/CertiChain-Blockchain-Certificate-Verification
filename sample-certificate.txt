@@ -1,0 +1,8 @@
+CERTICHAIN DEMO CERTIFICATE
+Certificate ID: CERT-2026-1001
+Student: Sara Ahmad
+Student ID: 20201001
+Program: Bachelor of Computer Science
+Institution: Example University
+Issue Date: 2026-05-15
+This text file is included only to demonstrate SHA-256 file verification.

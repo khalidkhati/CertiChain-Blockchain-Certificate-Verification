@@ -1,0 +1,22 @@
+REMIX SCREENSHOT CHECKLIST
+
+Only add these screenshots if the instructor asks for visual evidence:
+
+1. CertiChain.sol open in Remix.
+2. Successful compilation with the green check mark.
+3. Deployed CertiChain contract under Deployed Contracts.
+4. registerCertificate transaction completed successfully.
+5. checkCertificate returning Valid.
+6. checkCertificate returning Invalid with the wrong hash.
+7. revokeCertificate transaction completed successfully.
+8. checkCertificate returning Revoked.
+
+Recommended screenshot file names:
+01_Code.png
+02_Compile.png
+03_Deploy.png
+04_Register.png
+05_Valid.png
+06_Invalid.png
+07_Revoke.png
+08_Revoked.png

@@ -1,0 +1,64 @@
+CERTICHAIN REMIX TEST DATA
+
+1) registerCertificate
+
+VALUE field before calling:
+1000000000000000 Wei
+
+certificateId:
+CERT-2026-1001
+
+documentHash:
+0x20e43934d033e6e1a60454b10f0e6828aaf6628827474bcf83d80cb8b754e7d4
+
+studentName:
+Khaled Moataz Al-Khatib
+
+courseName:
+Blockchain
+
+institutionName:
+Example University
+
+issueDate:
+1782691200
+
+2) checkCertificate - expected Valid
+
+certificateId:
+CERT-2026-1001
+
+uploadedDocumentHash:
+0x20e43934d033e6e1a60454b10f0e6828aaf6628827474bcf83d80cb8b754e7d4
+
+3) checkCertificate - expected Invalid
+
+certificateId:
+CERT-2026-1001
+
+uploadedDocumentHash:
+0xd0610c7583049e846b1284d31d4dc92326c6bb573f4dac46f833ffb899ebd916
+
+4) checkCertificate - expected Not Found
+
+certificateId:
+CERT-NOT-FOUND
+
+uploadedDocumentHash:
+0x20e43934d033e6e1a60454b10f0e6828aaf6628827474bcf83d80cb8b754e7d4
+
+5) revokeCertificate
+
+certificateId:
+CERT-2026-1001
+
+After revocation, checkCertificate should return:
+Revoked
+
+6) payVerificationFee
+
+VALUE field before calling:
+100000000000000 Wei
+
+certificateId:
+CERT-2026-1001
